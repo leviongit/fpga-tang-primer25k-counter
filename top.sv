@@ -6,7 +6,7 @@ module top (
   output logic [6:0] segs
 );
 
-  logic [32:0] clkc = 32'h0;
+  logic [32:0] clkc = 33'h0;
 
   always@(posedge clk or posedge s1) begin
     if (s1) clkc <= 0;
